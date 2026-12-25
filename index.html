@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DigiCraft — منتجات رقمية وقوالب احترافية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Digi<span>Craft</span></a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav_features">المزايا</a>
+        <a href="#products" data-i18n="nav_products">القوالب</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+      </nav>
+      <div class="lang-switcher">
+        <select id="langSelect" aria-label="Language">
+          <option value="ar">العربية</option>
+          <option value="de">Deutsch</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge" data-i18n="hero_badge">أدوات رقمية جاهزة للتحميل الفوري</span>
+        <h1 data-i18n="hero_title">وفّر ساعات من العمل مع قوالبنا الرقمية الاحترافية</h1>
+        <p data-i18n="hero_subtitle">
+          مجموعة مختارة من القوالب العملية، الأدلة المصغّرة، وحزم المحتوى الجاهزة للتعديل والاستخدام الفوري — صُممت بدقة لتناسب سوق العمل والمحتوى الرقمي.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary" data-i18n="hero_cta_primary">تصفح القوالب</a>
+          <a href="#features" class="btn btn-secondary" data-i18n="hero_cta_secondary">كيف يعمل؟</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="features_title">لماذا تختار قوالبنا؟</h2>
+          <p data-i18n="features_subtitle">بساطة في الاستخدام، جودة في التصميم، وتحميل مباشر بدون تعقيد.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card feature-card">
+            <div class="icon">⚡</div>
+            <h3 data-i18n="feat1_title">تحميل فوري</h3>
+            <p data-i18n="feat1_desc">احصل على ملفاتك مباشرة بعد الاختيار بدون انتظار أو شحن.</p>
+          </div>
+          <div class="card feature-card">
+            <div class="icon">🎨</div>
+            <h3 data-i18n="feat2_title">سهولة التعديل</h3>
+            <p data-i18n="feat2_desc">قوالب منظمة بالكامل يمكنك تعديل ألوانها ونصوصها خلال دقائق.</p>
+          </div>
+          <div class="card feature-card">
+            <div class="icon">🌍</div>
+            <h3 data-i18n="feat3_title">متعددة اللغات</h3>
+            <p data-i18n="feat3_desc">محتوى يدعم العربية والألمانية والإنجليزية لمرونة كاملة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="products_title">أحدث القوالب والمنتجات الرقمية</h2>
+          <p data-i18n="products_subtitle">اختر الحزمة المناسبة لاحتياجك وابدأ فوراً.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card product-card">
+            <div class="product-tag" data-i18n="prod1_tag">الأكثر طلباً</div>
+            <h3 data-i18n="prod1_title">حزمة قوالب سيرة ذاتية (ألمانيا)</h3>
+            <p data-i18n="prod1_desc">3 نماذج احترافية متوافقة مع معايير التقديم في ألمانيا (Word & PDF) باللغتين الألمانية والإنجليزية.</p>
+            <div class="product-footer">
+              <span class="price">9 €</span>
+              <a href="#contact" class="btn btn-primary btn-sm" data-i18n="buy_now">اطلب الآن</a>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <div class="product-tag" data-i18n="prod2_tag">لصناع المحتوى</div>
+            <h3 data-i18n="prod2_title">50 قالباً لنصوص الفيديوهات القصيرة</h3>
+            <p data-i18n="prod2_desc">مقدمات جذابة وسيناريوهات جاهزة لـ TikTok وReels لرفع التفاعل وتوفير وقت الكتابة.</p>
+            <div class="product-footer">
+              <span class="price">12 €</span>
+              <a href="#contact" class="btn btn-primary btn-sm" data-i18n="buy_now">اطلب الآن</a>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <div class="product-tag" data-i18n="prod3_tag">إنتاجية</div>
+            <h3 data-i18n="prod3_title">جدول تنظيم المصاريف الشهرية</h3>
+            <p data-i18n="prod3_desc">قالب Excel وGoogle Sheets يحسب الدخل والمصاريف والمدخرات تلقائياً مع رسوم بيانية واضحة.</p>
+            <div class="product-footer">
+              <span class="price">7 €</span>
+              <a href="#contact" class="btn btn-primary btn-sm" data-i18n="buy_now">اطلب الآن</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <h2 data-i18n="contact_title">هل لديك سؤال أو طلب خاص؟</h2>
+        <p data-i18n="contact_subtitle">تواصل معنا عبر البريد الإلكتروني وسنرد عليك في أقرب وقت.</p>
+        <a href="mailto:hello@example.com" class="btn btn-primary" data-i18n="contact_btn">أرسل رسالة</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> DigiCraft. <span data-i18n="footer_rights">جميع الحقوق محفوظة.</span></p>
+      <div class="footer-links">
+        <a href="#" data-i18n="footer_privacy">سياسة الخصوصية</a>
+        <a href="#" data-i18n="footer_imprint">البيانات القانونية (Impressum)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
